@@ -1,0 +1,31 @@
+# Android build output
+/out/
+**/out/
+/build-output/
+/dist/
+/.repo/
+
+# Proprietary material: do not commit extracted firmware or blobs
+*.img
+*.bin
+*.elf
+*.mbn
+*.zip
+*.tgz
+*.tar.gz
+vendor/**/proprietary/
+firmware/**/images/
+
+# Local device captures and logs may contain identifiers
+device-captures/
+*.log
+*.txt.local
+
+# Python / editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
